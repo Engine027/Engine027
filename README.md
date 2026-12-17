@@ -12,13 +12,19 @@
   <a href="https://github.com/Engine027?tab=followers"><img src="https://img.shields.io/github/followers/Engine027?style=for-the-badge&logo=github&label=Followers&color=172554" alt="GitHub followers" /></a>
 </p>
 
----
+<p align="center">
+  <img src="assets/marquee.svg" alt="Swift, SwiftUI, Java, macOS, Apple Silicon, FRP, Automation, GitHub" width="100%" />
+</p>
 
 ## 👋 你好，我是张德帅
 
 我是一名关注**产品实用性与工程质量**的开发者，主要方向是 **macOS 原生应用、自动化工具、网络穿透与自建服务**。
 
 我倾向于从真实需求出发设计软件：明确问题边界，简化操作路径，并通过清晰的界面、稳定的实现和完善的文档，让工具真正易于使用和维护。
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Engine027 profile as Swift code" width="100%" />
+</p>
 
 <table>
   <tr>
@@ -42,6 +48,8 @@
     </td>
   </tr>
 </table>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## 🚀 精选项目
 
@@ -105,6 +113,18 @@
 
 > 以真实需求为起点，以可靠性与易用性为标准。
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## 🏆 成就与连续贡献
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Engine027&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=6" alt="Engine027 GitHub trophies" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Engine027&theme=tokyonight&hide_border=true&background=0B1026&ring=2DD4BF&fire=A78BFA&currStreakLabel=38BDF8" alt="Engine027 GitHub streak" />
+</p>
+
 ## 📊 GitHub 概览
 
 <p align="center">
@@ -121,6 +141,16 @@
 - 🔗 持续迭代 **FRP-Link**，优化 Mac 上的内网穿透配置与使用体验
 - 🤖 探索值得自动化的日常与工作场景，并沉淀为可复用的工具
 - 📚 研究优秀开源项目的产品设计与工程实践
+
+## 💭 每日一句
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Engine027&label=Profile%20views&color=0f766e&style=flat-square" alt="Profile views" />
+</p>
 
 <details>
   <summary><strong>更多关于我</strong></summary>

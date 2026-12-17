@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="Swift SwiftUI Java macOS FRP Automation GitHub">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
+  <rect width="1200" height="64" rx="16" fill="#0b1026"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="url(#g)">
+    <g>
+      <text x="0" y="42">SWIFT ✦ SWIFTUI ✦ JAVA ✦ macOS ✦ APPLE SILICON ✦ FRP ✦ AUTOMATION ✦ GITHUB ✦&nbsp;</text>
+      <text x="1180" y="42">SWIFT ✦ SWIFTUI ✦ JAVA ✦ macOS ✦ APPLE SILICON ✦ FRP ✦ AUTOMATION ✦ GITHUB ✦&nbsp;</text>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
