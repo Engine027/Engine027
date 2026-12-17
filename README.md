@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/marquee.svg" alt="Swift, SwiftUI, Java, macOS, Apple Silicon, FRP, Automation, GitHub" width="100%" />
+  <img src="assets/tech-marquee.svg" alt="Swift, SwiftUI, Java, macOS, Apple Silicon, FRP, Automation, GitHub" width="100%" />
 </p>
 
 ## 👋 你好，我是张德帅
