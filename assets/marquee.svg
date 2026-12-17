@@ -3,8 +3,8 @@
   <rect width="1200" height="64" rx="16" fill="#0b1026"/>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="700" fill="url(#g)">
     <g>
-      <text x="0" y="42">SWIFT ✦ SWIFTUI ✦ JAVA ✦ macOS ✦ APPLE SILICON ✦ FRP ✦ AUTOMATION ✦ GITHUB ✦&nbsp;</text>
-      <text x="1180" y="42">SWIFT ✦ SWIFTUI ✦ JAVA ✦ macOS ✦ APPLE SILICON ✦ FRP ✦ AUTOMATION ✦ GITHUB ✦&nbsp;</text>
+      <text x="0" y="42">SWIFT ✦ SWIFTUI ✦ JAVA ✦ macOS ✦ APPLE SILICON ✦ FRP ✦ AUTOMATION ✦ GITHUB ✦&#160;</text>
+      <text x="1180" y="42">SWIFT ✦ SWIFTUI ✦ JAVA ✦ macOS ✦ APPLE SILICON ✦ FRP ✦ AUTOMATION ✦ GITHUB ✦&#160;</text>
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="18s" repeatCount="indefinite"/>
     </g>
   </g>

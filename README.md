@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+macOS+apps+with+SwiftUI;Automating+repetitive+workflows;Connecting+local+services+with+FRP" alt="Building macOS apps, automating workflows, and connecting local services" />
+  <img src="assets/typing.svg" alt="Building macOS apps, automating workflows, and connecting local services" />
 </p>
 
 <p align="center">
@@ -91,7 +91,7 @@
 ## 🧰 技术栈
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=swift,java,apple,git,github&theme=dark" alt="Swift, Java, Apple, Git and GitHub" />
+  <img src="assets/skills.svg" alt="Swift, Java, Apple, Git and GitHub" />
 </p>
 
 <p align="center">
@@ -115,25 +115,10 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## 🏆 成就与连续贡献
+## 📊 项目概览
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Engine027&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=6" alt="Engine027 GitHub trophies" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Engine027&theme=tokyonight&hide_border=true&background=0B1026&ring=2DD4BF&fire=A78BFA&currStreakLabel=38BDF8" alt="Engine027 GitHub streak" />
-</p>
-
-## 📊 GitHub 概览
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Engine027&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1026&title_color=38bdf8&icon_color=2dd4bf&text_color=cbd5e1" alt="Engine027 GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Engine027&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1026&title_color=38bdf8&text_color=cbd5e1" alt="Engine027 most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Engine027&theme=tokyo-night&hide_border=true&bg_color=0b1026&color=38bdf8&line=2dd4bf&point=a78bfa&area=true" alt="Engine027 contribution activity graph" width="100%" />
+  <img src="assets/stats.svg" alt="Engine027 project overview" width="100%" />
 </p>
 
 ## 📌 当前关注
@@ -145,12 +130,9 @@
 ## 💭 每日一句
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
+  <img src="assets/quote.svg" alt="Random developer quote" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Engine027&label=Profile%20views&color=0f766e&style=flat-square" alt="Profile views" />
-</p>
 
 <details>
   <summary><strong>更多关于我</strong></summary>
