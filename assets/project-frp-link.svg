@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" role="img" aria-label="FRP-Link project">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs>
+  <rect width="600" height="220" rx="22" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.16"><circle cx="505" cy="105" r="48"/><circle cx="505" cy="105" r="78"/><circle cx="505" cy="105" r="108"/></g>
+  <path d="M405 165 C450 105, 470 150, 505 105 S555 55, 590 42" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-dasharray="7 8"/>
+  <circle cx="505" cy="105" r="8" fill="#2dd4bf"/><circle cx="438" cy="132" r="5" fill="#38bdf8"/><circle cx="562" cy="68" r="5" fill="#a78bfa"/>
+  <text x="38" y="62" font-family="ui-monospace, monospace" font-size="16" letter-spacing="3" fill="#7dd3fc">FEATURED · macOS APP</text>
+  <text x="36" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" fill="#ffffff">FRP-Link</text>
+  <text x="38" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" fill="#dbeafe">Native FRP client for Apple Silicon</text>
+  <text x="38" y="194" font-family="ui-monospace, monospace" font-size="16" fill="#99f6e4">SwiftUI · TLS · Keychain · Menu Bar</text>
+</svg>

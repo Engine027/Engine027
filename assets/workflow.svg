@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Development workflow: discover, design, build, verify, ship">
+  <defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
+  <rect width="1200" height="230" rx="24" fill="#0b1026"/>
+  <text x="600" y="48" text-anchor="middle" font-family="ui-monospace, monospace" font-size="17" letter-spacing="4" fill="#7dd3fc">HOW I BUILD</text>
+  <path d="M150 118 H1050" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle">
+    <g><circle cx="150" cy="118" r="34" fill="#172554" stroke="#38bdf8" stroke-width="3"/><text x="150" y="127" font-size="24">🔍</text><text x="150" y="182" font-size="21" font-weight="700" fill="#ffffff">发现需求</text><text x="150" y="206" font-size="15" fill="#94a3b8">Discover</text></g>
+    <g><circle cx="375" cy="118" r="34" fill="#2e1065" stroke="#a78bfa" stroke-width="3"/><text x="375" y="127" font-size="24">✏️</text><text x="375" y="182" font-size="21" font-weight="700" fill="#ffffff">简化设计</text><text x="375" y="206" font-size="15" fill="#94a3b8">Design</text></g>
+    <g><circle cx="600" cy="118" r="34" fill="#3b0764" stroke="#e879f9" stroke-width="3"/><text x="600" y="127" font-size="24">🛠️</text><text x="600" y="182" font-size="21" font-weight="700" fill="#ffffff">快速构建</text><text x="600" y="206" font-size="15" fill="#94a3b8">Build</text></g>
+    <g><circle cx="825" cy="118" r="34" fill="#422006" stroke="#fbbf24" stroke-width="3"/><text x="825" y="127" font-size="24">✅</text><text x="825" y="182" font-size="21" font-weight="700" fill="#ffffff">验证体验</text><text x="825" y="206" font-size="15" fill="#94a3b8">Verify</text></g>
+    <g><circle cx="1050" cy="118" r="34" fill="#042f2e" stroke="#2dd4bf" stroke-width="3"/><text x="1050" y="127" font-size="24">🚀</text><text x="1050" y="182" font-size="21" font-weight="700" fill="#ffffff">持续发布</text><text x="1050" y="206" font-size="15" fill="#94a3b8">Ship</text></g>
+  </g>
+</svg>

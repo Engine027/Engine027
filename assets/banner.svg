@@ -1,40 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Engine027 — Building useful tools for macOS and automation">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Engine027 — macOS and automation developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1026"/>
-      <stop offset="0.55" stop-color="#172554"/>
-      <stop offset="1" stop-color="#0f766e"/>
+      <stop offset="0" stop-color="#070b1d"/><stop offset="0.52" stop-color="#172554"/><stop offset="1" stop-color="#0f766e"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.55" stop-color="#a78bfa"/>
-      <stop offset="1" stop-color="#2dd4bf"/>
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="0.55" stop-color="#a78bfa"/><stop offset="1" stop-color="#2dd4bf"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.055"/>
+    </pattern>
+    <radialGradient id="glow"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.38"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
   </defs>
+  <rect width="1200" height="340" rx="30" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="30" fill="url(#grid)"/>
+  <circle cx="1040" cy="20" r="280" fill="url(#glow)"/><circle cx="70" cy="350" r="230" fill="url(#glow)" opacity="0.65"/>
+  <path id="orbit" d="M760 285 C860 185, 930 285, 1010 180 S1120 80, 1185 55" fill="none" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle r="6" fill="#2dd4bf"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
+  <circle r="4" fill="#a78bfa"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
 
-  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
-  <circle cx="1030" cy="40" r="260" fill="url(#glow)"/>
-  <circle cx="90" cy="330" r="220" fill="url(#glow)" opacity="0.7"/>
-
-  <g fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5">
-    <circle cx="1025" cy="170" r="72"/>
-    <circle cx="1025" cy="170" r="112"/>
-    <circle cx="1025" cy="170" r="152"/>
-    <path d="M850 260 C930 190, 960 250, 1025 170 S1130 95, 1190 70"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="72" y="48" width="218" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="94" cy="65" r="5" fill="#2dd4bf"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="108" y="71" font-size="15" letter-spacing="2" fill="#bae6fd">OPEN TO BUILD</text>
   </g>
-  <g fill="#2dd4bf">
-    <circle cx="1025" cy="170" r="7"/>
-    <circle cx="1137" cy="170" r="5" opacity="0.8"/>
-    <circle cx="953" cy="98" r="5" opacity="0.8"/>
-    <circle cx="1097" cy="242" r="5" opacity="0.8"/>
+  <text x="68" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="78" font-weight="800" fill="#ffffff">Engine027</text>
+  <text x="72" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="31" font-weight="700" fill="url(#accent)">张德帅 · macOS &amp; Automation Developer</text>
+  <text x="72" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" fill="#cbd5e1">原生应用 · 自动化工具 · 网络穿透 · 自建服务</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
+    <rect x="72" y="278" width="104" height="34" rx="8" fill="#f05138" fill-opacity="0.18" stroke="#f05138" stroke-opacity="0.55"/><text x="94" y="300" fill="#fecaca">Swift</text>
+    <rect x="190" y="278" width="104" height="34" rx="8" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.55"/><text x="210" y="300" fill="#bae6fd">SwiftUI</text>
+    <rect x="308" y="278" width="88" height="34" rx="8" fill="#ed8b00" fill-opacity="0.18" stroke="#ed8b00" stroke-opacity="0.55"/><text x="332" y="300" fill="#fed7aa">Java</text>
+    <rect x="410" y="278" width="88" height="34" rx="8" fill="#2dd4bf" fill-opacity="0.16" stroke="#2dd4bf" stroke-opacity="0.55"/><text x="438" y="300" fill="#99f6e4">FRP</text>
   </g>
 
-  <text x="72" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" letter-spacing="4" fill="#7dd3fc">&lt; HELLO, WORLD /&gt;</text>
-  <text x="68" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="76" font-weight="800" fill="#ffffff">Engine027</text>
-  <text x="72" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="600" fill="url(#accent)">张德帅 · Building useful tools</text>
-  <text x="72" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" fill="#cbd5e1">macOS 原生应用 · 自动化工具 · 网络穿透与自建服务</text>
+  <g>
+    <rect x="800" y="72" width="330" height="196" rx="18" fill="#020617" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.18"/>
+    <circle cx="830" cy="100" r="7" fill="#fb7185"/><circle cx="856" cy="100" r="7" fill="#fbbf24"/><circle cx="882" cy="100" r="7" fill="#34d399"/>
+    <text x="1020" y="106" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#94a3b8">engine027 — zsh</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17">
+      <text x="830" y="148" fill="#2dd4bf">$ whoami</text>
+      <text x="830" y="178" fill="#e2e8f0">builder of useful tools</text>
+      <text x="830" y="212" fill="#2dd4bf">$ focus --now</text>
+      <text x="830" y="242" fill="#e2e8f0">FRP-Link · macOS · automation</text>
+    </g>
+  </g>
 </svg>
