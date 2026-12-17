@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Engine027 — Building useful tools for macOS and automation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1030" cy="40" r="260" fill="url(#glow)"/>
+  <circle cx="90" cy="330" r="220" fill="url(#glow)" opacity="0.7"/>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5">
+    <circle cx="1025" cy="170" r="72"/>
+    <circle cx="1025" cy="170" r="112"/>
+    <circle cx="1025" cy="170" r="152"/>
+    <path d="M850 260 C930 190, 960 250, 1025 170 S1130 95, 1190 70"/>
+  </g>
+  <g fill="#2dd4bf">
+    <circle cx="1025" cy="170" r="7"/>
+    <circle cx="1137" cy="170" r="5" opacity="0.8"/>
+    <circle cx="953" cy="98" r="5" opacity="0.8"/>
+    <circle cx="1097" cy="242" r="5" opacity="0.8"/>
+  </g>
+
+  <text x="72" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" letter-spacing="4" fill="#7dd3fc">&lt; HELLO, WORLD /&gt;</text>
+  <text x="68" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="76" font-weight="800" fill="#ffffff">Engine027</text>
+  <text x="72" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="600" fill="url(#accent)">张德帅 · Building useful tools</text>
+  <text x="72" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" fill="#cbd5e1">macOS 原生应用 · 自动化工具 · 网络穿透与自建服务</text>
+</svg>
